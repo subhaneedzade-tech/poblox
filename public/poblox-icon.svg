@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="pentagon">
+      <polygon points="256,16 488,184 399,472 113,472 24,184" />
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" fill="#111216" />
+  <g clipPath="url(#pentagon)">
+    <rect width="512" height="512" fill="#23262E" />
+    <rect x="168" y="384" width="72" height="112" rx="8" fill="#22c55e" />
+    <rect x="272" y="384" width="72" height="112" rx="8" fill="#22c55e" />
+    <rect x="80" y="240" width="72" height="152" rx="16" fill="#facc15" />
+    <rect x="360" y="240" width="72" height="152" rx="16" fill="#facc15" />
+    <rect x="160" y="240" width="192" height="152" rx="16" fill="#2563eb" />
+    <rect x="176" y="96" width="160" height="136" rx="24" fill="#facc15" />
+    <circle cx="224" cy="152" r="13" fill="#111827" />
+    <circle cx="288" cy="152" r="13" fill="#111827" />
+    <path d="M216 184 Q256 208 296 184" fill="none" stroke="#111827" stroke-width="13" stroke-linecap="round" />
+  </g>
+  <polygon
+    points="256,16 488,184 399,472 113,472 24,184"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-opacity="0.32"
+    stroke-width="14"
+    stroke-linejoin="round"
+  />
+</svg>

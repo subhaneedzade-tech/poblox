@@ -1,0 +1,6 @@
+{
+  "name": "BlokDünya — 3D Oyun Platforması və Mini AI Studio",
+  "description": "Roblox tərzi 3D blok oyun platforması və daxili Mini AI Oyun Qurucusu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
